@@ -1,7 +1,6 @@
 * git pull origin master
   * 最新のmasterを手に入れる
 * git checkout -b 新しいブランチ名
-  * 
 * なにかする
 * git add 変更したファイル
 * git commit -m "コミットメッセージ"
